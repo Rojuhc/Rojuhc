@@ -2,10 +2,10 @@
 
 👨‍💻Certified Software Engineer @ NIIT <br/>
 👨‍🚀Software Engineering Major @ Miva University <br/>
-🛰️My Updated Portfolio: https://godwin-jco.vercel.app/ <br/>
+🛰️My Updated Portfolio: [godwin-jco.dev](https://godwin-jco.vercel.app/) <br/>
 
 
-## 🌐 Socials:
+## 🌐 Connect with me:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/godwin.jco) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/godwinjco/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/godwin_jco) 
 
 # 💻 Tech Stack:

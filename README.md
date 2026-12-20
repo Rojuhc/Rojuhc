@@ -22,9 +22,9 @@
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,react,nextjs,tailwind,java,git,github,go,py,cpp,dart,django,docker,express,nodejs,flutter,kubernetes,mongodb,mysql,npm,vercel,postgres,supabase,ts,vscode,vue,angular,linux,firebase,aws,heroku,prisma)](https://skillicons.dev)
 
 # 📊 Stats:
-![](https://github-readme-stats.shion.dev/api?username=Rojuhc&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Rojuhc&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rojuhc&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
+<!-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rojuhc&show_icons=true&theme=tokyonight) -->
+![GitHub Streak](https://streak-stats.demolab.com?user=Rojuhc&theme=tokyonight&hide_border=true)
 
 ---
 [![](https://komarev.com/ghpvc/?username=Rojuhc&icon=0&color=0)](https://visitcount.itsvg.in)

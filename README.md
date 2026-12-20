@@ -2,7 +2,7 @@
 
 <h1 align="center"> Hi, I'm Godwin JCO. </h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=20&lines=%3E+Software+Engineer;%3E+Fullstack+Developer;%3E+Turning+Ideas+Into+Reality" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=30&lines=%3E+Software+Engineer;%3E+Fullstack+Developer;%3E+Turning+Ideas+Into+Reality" alt="Typing SVG" />
 </p>
 <p width=100%>
 <img align="right" src="./astro.png" width="280" height="280" alt="Astro Illustration"/>

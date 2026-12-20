@@ -7,7 +7,7 @@
 <p width=100%>
 <img align="right" src="./astro.png" width="280" height="280" alt="Astro Illustration"/>
   <p align="left">
-    <br/>
+    <br/><br/>
     👨‍💻Certified Software Engineer @ NIIT <br/>
     👨‍🚀Software Engineering Major @ Miva University <br/>
     🦹I'm Batman.. Frontend dev by Day, Backend dev by Night <br/>

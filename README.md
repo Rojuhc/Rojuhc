@@ -1,5 +1,7 @@
-## Hi there, I'm Godwin JCO. 
 
+
+## Hi there, I'm Godwin JCO. 
+<img align="right" src="./astro.png" width="280" alt="Astro Illustration"/>
 👨‍💻Certified Software Engineer @ NIIT <br/>
 👨‍🚀Software Engineering Major @ Miva University <br/>
 🛰️My Updated Portfolio: [godwin-jco.dev](https://godwin-jco.vercel.app/) <br/>

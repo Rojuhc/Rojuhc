@@ -34,7 +34,7 @@
 <br/><br/>
 
 # 📊 Stats:
-<div align="center">
+<div align="right">
 <!-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rojuhc&show_icons=true&theme=tokyonight) -->
   
 ![GitHub Streak](https://streak-stats.demolab.com?user=Rojuhc&theme=tokyonight&hide_border=true)
